@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 中文情感分析：五模型对比实验
 
 基于 ChnSentiCorp 数据集的中文情感分析（二分类），对比 SVM、Bi-LSTM、BERT、Qwen2.5-7B Zero-shot、Qwen2.5-7B LoRA 五种方法。
@@ -74,3 +75,6 @@ python plot_results.py
 
 - SVM / Bi-LSTM / BERT：CPU 即可，BERT 建议 4GB+ VRAM
 - Qwen 模型（LoRA 微调）：建议 16GB+ VRAM（如 NVIDIA RTX 3080 / A4000）
+=======
+# Statistical-Computingg-and-Software_Course-Design
+>>>>>>> 9208626c1e200e82bfae9ab82fa4f45bc73b2e87
